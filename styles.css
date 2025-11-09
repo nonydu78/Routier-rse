@@ -1,0 +1,6 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:0;background:#f2f2f2;}
+header{background:#ffffff;padding:15px;text-align:center;font-size:20px;font-weight:bold;}
+button{width:90%;margin:10px auto;display:block;padding:15px;border:none;border-radius:8px;font-size:18px;}
+#start{background:#2d89ef;color:white;}
+#stop{background:#d9534f;color:white;}
+#log{margin:20px;padding:10px;background:white;border-radius:8px;}
